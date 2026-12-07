@@ -1,0 +1,154 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 100%;
+    background-color: #f9fafb;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+ul li {
+    list-style-type: none;
+}
+a {
+    text-decoration: none;
+}
+header {
+    padding: 50px 0;
+    background-color: #dfe6ec;
+}
+h1, h2 {
+    color: #505050;
+    text-align: center;
+}
+nav {
+    min-height: 64px;
+    background-color: #364759;
+    border-color: #212b36;
+    overflow: auto;
+}
+nav li {
+    float: left;
+    width: 100px;
+}
+nav a {
+    display: block;
+    color: white;
+    line-height: 4em;
+    font-weight: bold;
+    text-align: center;
+}
+nav li a:hover {
+    color: #212b36;
+    background-color: #dfe6ec;
+}
+main {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 16px;
+    overflow: auto;
+}
+p {
+    font-size: 16px;
+    line-height: 1.3em;
+    margin: 0.7em 0;
+    color: #212b36;
+}
+footer {
+    clear: both;
+    background-color: #364759;
+    color: white;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+footer p {
+    color: inherit;
+    text-align: center;
+}
+
+.Img {
+    width: 200px;
+    max-width: 45%;
+    height: auto;
+    clear: both;
+}
+.left {
+    float: left;
+    margin: 0 15px 10px 0;
+}
+.right {
+    float: right;
+    margin: 0 0 10px 15px;
+}
+.inline-img {
+    text-align: center;
+}
+.inline-img img {
+    display: inline-block;
+    width: 250px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.5);
+}
+
+.square {
+    width: 90px;
+    height: 90px;
+    margin: 30px auto;
+    background-color: #123456;
+    animation-name: spin;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    25% { background-color: yellow; }
+    100% { transform: rotate(360deg); }
+}
+.inline-img img {
+    max-width: 35%;
+    transform: scale(0.95);
+    transition: transform 0.3s;
+}
+.inline-img img:hover {
+    transform: scale(1);
+}
+
+.multimedia {
+    overflow: auto;
+}
+.multimedia-video {
+    display: inline-block;
+    float: left;
+    padding-left: 5px;
+    padding-right: 5px;
+    width: 33.33%;
+    box-sizing: border-box;
+}
+.multimedia-video video {
+    width: 100%;
+}
+
+nav form {
+    float: right;
+    padding: 15px 8px;
+}
+nav input {
+    max-width: 120px;
+    padding: 5px;
+}
+#comment {
+    padding: 15px 0;
+}
+#comment input, #comment textarea {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 5px;
+    border: 1px solid #8796a5;
+}
+#comment label {
+    display: block;
+}
